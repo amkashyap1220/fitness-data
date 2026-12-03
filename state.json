@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-02T10:39:27.469Z",
+  "generated_at": "2026-12-03T10:39:40.437Z",
   "plan": {
-    "date": "2026-12-02",
+    "date": "2026-12-03",
     "day": "push",
     "dayName": "Push",
     "number": 2,
@@ -83,13 +83,13 @@
         ],
         "weight": null,
         "note": "No history yet: find a weight you can do for 12 to 20 reps",
-        "why": "extra side delts work (0.4 sets a week lately, target 10); your #1 for side delts",
+        "why": "extra side delts work (0 sets a week lately, target 10); your #1 for side delts",
         "flex": true
       }
     ],
     "notes": [
-      "22 skipped since your last workout, so Push is still up.",
-      "23 days since your last workout: weights are about 10% lighter today."
+      "23 skipped since your last workout, so Push is still up.",
+      "24 days since your last workout: weights are about 10% lighter today."
     ]
   }
 }
