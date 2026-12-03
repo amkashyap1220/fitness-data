@@ -426,5 +426,62 @@
     "lifts": [],
     "auto": true,
     "notes": "No reply that day."
+  },
+  "2026-12-03": {
+    "status": "in_progress",
+    "day": "push",
+    "started": "2026-12-03T22:49:14.695Z",
+    "cardio": [
+      {
+        "machine": "treadmill",
+        "minutes": 5
+      }
+    ],
+    "lifts": [
+      {
+        "exercise": "machine-chest-press",
+        "sets": [
+          {
+            "weight": 55,
+            "reps": 6
+          },
+          {
+            "weight": 55,
+            "reps": 6
+          },
+          {
+            "weight": 55,
+            "reps": 6
+          }
+        ]
+      },
+      {
+        "exercise": "tricep-pushdown",
+        "sets": [
+          {
+            "weight": 27.5,
+            "reps": 6
+          },
+          {
+            "weight": 27.5,
+            "reps": 6
+          },
+          {
+            "weight": 27.5,
+            "reps": 6
+          }
+        ]
+      }
+    ],
+    "recommended": {
+      "lifts": [
+        "machine-chest-press",
+        "machine-shoulder-press",
+        "pec-deck",
+        "overhead-tricep-extension",
+        "cable-lateral-raise"
+      ],
+      "cardio": "treadmill"
+    }
   }
 }
