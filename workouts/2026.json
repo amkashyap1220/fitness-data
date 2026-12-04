@@ -428,7 +428,7 @@
     "notes": "No reply that day."
   },
   "2026-12-03": {
-    "status": "in_progress",
+    "status": "completed",
     "day": "push",
     "started": "2026-12-03T22:49:14.695Z",
     "cardio": [
@@ -482,6 +482,7 @@
         "cable-lateral-raise"
       ],
       "cardio": "treadmill"
-    }
+    },
+    "auto": true
   }
 }

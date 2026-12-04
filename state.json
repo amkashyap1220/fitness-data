@@ -1,81 +1,51 @@
 {
-  "generated_at": "2026-12-03T10:39:40.437Z",
+  "generated_at": "2026-12-04T10:39:18.495Z",
   "plan": {
-    "date": "2026-12-03",
-    "day": "push",
-    "dayName": "Push",
+    "date": "2026-12-04",
+    "day": "pull",
+    "dayName": "Pull",
     "number": 2,
     "cardio": {
       "minutes": 25,
-      "machine": "treadmill",
+      "machine": "bike",
       "why": "not used in the last 2 weeks"
     },
     "lifts": [
       {
-        "slot": "h_press",
-        "slotName": "Horizontal press",
-        "exercise": "machine-chest-press",
-        "name": "Machine chest press",
+        "slot": "v_pull",
+        "slotName": "Vertical pull",
+        "exercise": "lat-pulldown",
+        "name": "Lat pulldown",
         "sets": 3,
         "reps": [
           8,
           12
         ],
-        "weight": 50,
-        "note": "Last: 55 × 12, 10, 10 on 2026-11-05. Same weight, beat it by a rep (eased back after the break)",
-        "why": "your #1 for horizontal press, logged 1× in the last 8 weeks",
+        "weight": 100,
+        "note": "Last: 100 × 9, 9 on 2026-11-08. Same weight, beat it by a rep",
+        "why": "your #1 for vertical pull, logged 1× in the last 8 weeks",
         "flex": false
       },
       {
-        "slot": "v_press",
-        "slotName": "Vertical press",
-        "exercise": "machine-shoulder-press",
-        "name": "Machine shoulder press",
+        "slot": "h_row",
+        "slotName": "Horizontal row",
+        "exercise": "seated-cable-row",
+        "name": "Seated cable row",
         "sets": 3,
         "reps": [
           8,
           12
         ],
-        "weight": 70,
-        "note": "Last: 78 × 10, 5 on 2026-11-05. Same weight, beat it by a rep (eased back after the break)",
-        "why": "your #2 for vertical press, logged 1× in the last 8 weeks",
-        "flex": false
-      },
-      {
-        "slot": "chest_acc",
-        "slotName": "Incline or chest isolation",
-        "exercise": "pec-deck",
-        "name": "Pec deck",
-        "sets": 3,
-        "reps": [
-          10,
-          15
-        ],
         "weight": null,
-        "note": "No history yet: find a weight you can do for 10 to 15 reps",
-        "why": "your #1 for incline or chest isolation",
+        "note": "No history yet: find a weight you can do for 8 to 12 reps",
+        "why": "your #1 for horizontal row",
         "flex": false
       },
       {
-        "slot": "triceps",
-        "slotName": "Triceps",
-        "exercise": "overhead-tricep-extension",
-        "name": "Overhead cable tricep extension",
-        "sets": 3,
-        "reps": [
-          10,
-          15
-        ],
-        "weight": null,
-        "note": "No history yet: find a weight you can do for 10 to 15 reps",
-        "why": "your #1 for triceps",
-        "flex": false
-      },
-      {
-        "slot": "side_delts",
-        "slotName": "Side delts",
-        "exercise": "cable-lateral-raise",
-        "name": "Cable lateral raise",
+        "slot": "rear_delts",
+        "slotName": "Rear delts",
+        "exercise": "reverse-pec-deck",
+        "name": "Reverse pec deck",
         "sets": 3,
         "reps": [
           12,
@@ -83,13 +53,40 @@
         ],
         "weight": null,
         "note": "No history yet: find a weight you can do for 12 to 20 reps",
-        "why": "extra side delts work (0 sets a week lately, target 10); your #1 for side delts",
+        "why": "your #1 for rear delts",
+        "flex": false
+      },
+      {
+        "slot": "biceps",
+        "slotName": "Biceps",
+        "exercise": "db-curl",
+        "name": "Dumbbell curl",
+        "sets": 3,
+        "reps": [
+          8,
+          12
+        ],
+        "weight": null,
+        "note": "No history yet: find a weight you can do for 8 to 12 reps",
+        "why": "your #1 for biceps",
+        "flex": false
+      },
+      {
+        "slot": "h_row",
+        "slotName": "Horizontal row",
+        "exercise": "chest-supported-row",
+        "name": "Chest-supported row",
+        "sets": 3,
+        "reps": [
+          8,
+          12
+        ],
+        "weight": 70,
+        "note": "Last: 70 × 6 on 2026-11-08. Same weight, beat it by a rep",
+        "why": "extra upper back work (1.1 sets a week lately, target 10); logged 1× in the last 8 weeks",
         "flex": true
       }
     ],
-    "notes": [
-      "23 skipped since your last workout, so Push is still up.",
-      "24 days since your last workout: weights are about 10% lighter today."
-    ]
+    "notes": []
   }
 }
