@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-05T10:39:09.619Z",
+  "generated_at": "2026-12-06T10:39:11.322Z",
   "plan": {
-    "date": "2026-12-05",
+    "date": "2026-12-06",
     "day": "pull",
     "dayName": "Pull",
     "number": 2,
@@ -83,12 +83,12 @@
         ],
         "weight": 70,
         "note": "Last: 70 × 6 on 2026-11-08. Same weight, beat it by a rep",
-        "why": "extra upper back work (1.1 sets a week lately, target 10); logged 1× in the last 8 weeks",
+        "why": "extra upper back work (0 sets a week lately, target 10); logged 1× in the last 8 weeks",
         "flex": true
       }
     ],
     "notes": [
-      "1 skipped since your last workout, so Pull is still up."
+      "2 skipped since your last workout, so Pull is still up."
     ]
   }
 }
