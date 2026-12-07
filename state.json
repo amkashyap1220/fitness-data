@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-06T10:39:11.322Z",
+  "generated_at": "2026-12-07T10:39:15.787Z",
   "plan": {
-    "date": "2026-12-06",
+    "date": "2026-12-07",
     "day": "pull",
     "dayName": "Pull",
     "number": 2,
@@ -88,7 +88,7 @@
       }
     ],
     "notes": [
-      "2 skipped since your last workout, so Pull is still up."
+      "3 skipped since your last workout, so Pull is still up."
     ]
   }
 }
