@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-09T10:39:06.185Z",
+  "generated_at": "2026-12-10T10:39:07.697Z",
   "plan": {
-    "date": "2026-12-09",
+    "date": "2026-12-10",
     "day": "pull",
     "dayName": "Pull",
     "number": 2,
@@ -21,8 +21,8 @@
           8,
           12
         ],
-        "weight": 100,
-        "note": "Last: 100 × 9, 9 on 2026-11-08. Same weight, beat it by a rep",
+        "weight": 90,
+        "note": "Last: 100 × 9, 9 on 2026-11-08. Same weight, beat it by a rep (eased back after the break)",
         "why": "your #1 for vertical pull, logged 1× in the last 8 weeks",
         "flex": false
       },
@@ -81,14 +81,15 @@
           8,
           12
         ],
-        "weight": 70,
-        "note": "Last: 70 × 6 on 2026-11-08. Same weight, beat it by a rep",
+        "weight": 65,
+        "note": "Last: 70 × 6 on 2026-11-08. Same weight, beat it by a rep (eased back after the break)",
         "why": "extra upper back work (0 sets a week lately, target 10); logged 1× in the last 8 weeks",
         "flex": true
       }
     ],
     "notes": [
-      "5 skipped since your last workout, so Pull is still up."
+      "6 skipped since your last workout, so Pull is still up.",
+      "7 days since your last workout: weights are about 10% lighter today."
     ]
   }
 }
