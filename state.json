@@ -1,7 +1,7 @@
 {
-  "generated_at": "2026-12-20T10:34:09.112Z",
+  "generated_at": "2026-12-21T10:34:05.340Z",
   "plan": {
-    "date": "2026-12-20",
+    "date": "2026-12-21",
     "day": "pull",
     "dayName": "Pull",
     "number": 2,
@@ -88,8 +88,8 @@
       }
     ],
     "notes": [
-      "16 skipped since your last workout, so Pull is still up.",
-      "17 days since your last workout: weights are about 10% lighter today."
+      "17 skipped since your last workout, so Pull is still up.",
+      "18 days since your last workout: weights are about 10% lighter today."
     ]
   }
 }
